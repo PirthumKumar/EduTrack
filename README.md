@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # EduTrack — Study Progress Tracker (IBM4203 Coursework #3)
 
 Kotlin · Jetpack Compose · Material 3 · MVVM (ViewModel + StateFlow) · Room · Navigation Compose
@@ -88,3 +89,6 @@ com.example.edutrack
 6. Stats: weekly chart, heat-map, achievements. Toggle light/dark.
 7. Focus Timer: choose “1 min (test)”, start, show confetti + new session in History.
 8. Open `TimerViewModel.kt` (or `SessionFormViewModel.kt`) and explain one major feature’s code; mention MVVM + Room + Navigation arguments.
+=======
+# EduTrack
+>>>>>>> 594fbe258df961170272d2f237bbb260372ebf93
